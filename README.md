@@ -1,3 +1,13 @@
+ELEGIMOS 
+
+banco_preguntas.csv → Sprint 16 → carpeta descargas.
+https://github.com/nauzetramos007-alt/Azul/blob/main/sprint-16/descargas/banco_preguntas.csv
+
+modelo_candidato.joblib → Sprint 15
+https://github.com/nauzetramos007-alt/Azul/blob/main/sprint-15/modelo_candidato.joblib
+
+
+
 Los tres archivos no se descargan necesariamente del mismo sitio. Para trabajar correctamente con el cuaderno 03_modelos.ipynb (Sprint 15), hay que distinguir cuáles son archivos de entrada y cuál se genera durante la ejecución.
 1. Origen correcto de cada archivo
 Archivo	De dónde procede
