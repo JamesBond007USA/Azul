@@ -1,42 +1,66 @@
-ELEGIMOS 
+# ORIGEN Y PROCEDENCIA DE LOS ARCHIVOS · SPRINT 15
 
-banco_preguntas.csv → Sprint 16 → carpeta descargas.
-https://github.com/nauzetramos007-alt/Azul/blob/main/sprint-16/descargas/banco_preguntas.csv
+## 1. DESCARGAS PÚBLICAS · GitHub
 
-modelo_candidato.joblib → Sprint 15
-https://github.com/nauzetramos007-alt/Azul/blob/main/sprint-15/modelo_candidato.joblib
+Archivos publicados en el repositorio público:
 
+- **banco_preguntas.csv**
+  https://github.com/JamesBond007USA/Azul/blob/main/descargas/banco_preguntas.csv
 
+- **modelo_candidato.joblib**
+  https://github.com/JamesBond007USA/Azul/blob/main/descargas/modelo_candidato.joblib
 
-Los tres archivos no se descargan necesariamente del mismo sitio. Para trabajar correctamente con el cuaderno 03_modelos.ipynb (Sprint 15), hay que distinguir cuáles son archivos de entrada y cuál se genera durante la ejecución.
-1. Origen correcto de cada archivo
-Archivo	De dónde procede
-asistente_fp.sqlite	Entrega del Sprint 14
-banco_preguntas.csv	Proyecto_S14_Rev_OK\sprint-14\
-modelo_candidato.joblib	Entrega del Sprint 15; lo genera el propio cuaderno en la celda 21
+## 2. DESCARGAS PRIVADAS · Repositorio Nauzet
 
-Importante: no necesitas descargar modelo_candidato.joblib antes de ejecutar el entrenamiento si vas a generarlo con 03_modelos.ipynb.
-2. Rutas que debes buscar en tus entregas
-Base de datos SQLite:
-Proyecto_S14_Rev_OK\sprint-14\datos\db\asistente_fp.sqlite
+**Seleccionamos estas versiones como referencias de trabajo:**
 
+- **banco_preguntas.csv → Sprint 16 → carpeta descargas**
+  https://github.com/nauzetramos007-alt/Azul/blob/main/sprint-16/descargas/banco_preguntas.csv
 
-También puede existir una copia en descargas.
+- **modelo_candidato.joblib → Sprint 15**
+  https://github.com/nauzetramos007-alt/Azul/blob/main/sprint-15/modelo_candidato.joblib
 
-Banco de preguntas:
-Proyecto_S14_Rev_OK\sprint-14\banco_preguntas.csv
+## 3. PROCEDENCIA CORRECTA DE LOS TRES ARCHIVOS
 
+| Archivo | Procedencia | Función |
+|---|---|---|
+| `asistente_fp.sqlite` | Sprint 14 | Entrada |
+| `banco_preguntas.csv` | Sprint 16 (referencia seleccionada) | Entrada |
+| `modelo_candidato.joblib` | Sprint 15 | Salida del entrenamiento |
 
-Modelo entrenado:
-Proyecto_S15_Rev_OK\modelo_candidato.joblib
+## 4. RUTAS DE LOS ARCHIVOS EN LAS ENTREGAS
 
+**Base de datos SQLite:**
 
-Hay copias de estos recursos en la entrega S16 que verificamos anteriormente.
-3. ¿Qué necesita realmente 03_modelos.ipynb?
-- asistente_fp.sqlite: entrada.
-- banco_preguntas.csv: entrada.
-- modelo_candidato.joblib: salida del entrenamiento (celda 21), comprobada posteriormente en la celda 23.
-Conclusión
-No descargues los tres indiscriminadamente. Primero localiza los dos archivos de entrada de S14 y ejecuta el cuaderno para generar el modelo.
+`Proyecto_S14_Rev_OK\sprint-14\datos\db\asistente_fp.sqlite`
 
-Mi recomendación: utiliza los archivos originales de las entregas S14 y S15, no versiones de procedencia desconocida de Internet.
+También puede existir una copia en `descargas`.
+
+**Banco de preguntas:**
+
+`Proyecto_S14_Rev_OK\sprint-14\banco_preguntas.csv`
+
+Como referencia alternativa seleccionada, utilizamos el banco publicado en Sprint 16.
+
+**Modelo entrenado:**
+
+`Proyecto_S15_Rev_OK\modelo_candidato.joblib`
+
+## 5. FUNCIONAMIENTO DEL CUADERNO `03_modelos.ipynb`
+
+El cuaderno del Sprint 15 distingue dos archivos de entrada y uno de salida:
+
+1. `asistente_fp.sqlite`: se utiliza como entrada.
+2. `banco_preguntas.csv`: se utiliza como entrada.
+3. `modelo_candidato.joblib`: se genera durante el entrenamiento en la **celda 21** y se comprueba posteriormente en la **celda 23**.
+
+**IMPORTANTE:** No es necesario descargar previamente `modelo_candidato.joblib` si se va a generar ejecutando el entrenamiento.
+
+## 6. CONCLUSIÓN
+
+- Utilizar la base de datos original del Sprint 14.
+- Utilizar el banco de preguntas seleccionado del Sprint 16.
+- Generar el modelo candidato mediante el cuaderno `03_modelos.ipynb` del Sprint 15.
+- Comprobar el archivo generado al finalizar la ejecución.
+
+**Criterio:** mantener la trazabilidad de los archivos y evitar utilizar versiones de procedencia desconocida.
